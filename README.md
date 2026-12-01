@@ -35,3 +35,4 @@ A beginner-friendly Flask application for the SCAD combined lab assignment.
 `python -m unittest discover -s tests -v`
 
 Student records are stored in memory for this lab demonstration. They reset when the Flask server restarts.Feature branch work completed.
+Project status: Main branch version.
