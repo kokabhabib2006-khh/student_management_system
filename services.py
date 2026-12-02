@@ -15,7 +15,7 @@ def calculate_grade(mark: float) -> str:
         raise TypeError("Mark must be numeric.")
     if not MIN_MARK <= mark <= MAX_MARK:
         raise ValueError("Mark must be between 0 and 100.")
-    if mark >= 80:
+    if mark >= 90:
         return "A"
     if mark >= 70:
         return "B"
